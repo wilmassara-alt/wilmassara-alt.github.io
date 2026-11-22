@@ -59,3 +59,45 @@ Cloudflare Web Analytics (bots excluded):
 - Last 30 days: about 100 visits, 110 page views (30-day view is sampled so numbers are rounded).
 - Core Web Vitals from real visitors (24h): LCP P75 1.2s, INP and CLS all good.
 Redirects for the old Squarespace paths (/gen-z-speaker, /booking, /contact, /faqs, old 7-reasons blog slug) were added to astro.config.mjs and deployed today.
+
+## 22 November 2026
+
+Second monthly review (scheduled run, nobody present to sign in).
+
+### Health
+- `npm run build`: 40 pages built, no errors (build includes uncommitted working-tree edits to site.ts, Base.astro, astro.config.mjs and seven other files; those are not committed or deployed).
+- Live checks: /, /speaking/, /book/, /sitemap-index.xml, /robots.txt all HTTP 200. Home title "Wil Massara | Gen Z Keynote Speaker for Staff Events, Culture & Retention".
+- Audit of 46 dist pages: no broken internal links, no missing alt text, no duplicate titles or descriptions, canonicals all match. Thin pages are all noindex redirect stubs (/home/, /contact/, /booking/, /faqs/, /gen-z-speaker/, two old blog slugs) plus /thank-you/ (189 words, noindex). Fine.
+- Live money pages carry the 9 November changes (Gen Z workplace page says Australia in title and H1).
+
+### Search Console
+- Not captured. The browser pane hit the Google sign-in page (accounts.google.com) for hello@wilmassara.com. Last known numbers (6 Nov): 21 clicks, 574 impressions, position 6.1, 170 AI-feature impressions.
+
+### Cloudflare
+- Not captured. dash.cloudflare.com asked for sign-in.
+
+### Growth dashboard
+- Not refreshed: both sources were unreadable. Left as it was (data to 3 Nov).
+
+### AI visibility (web search, 22 Nov 2026)
+| Query | wilmassara.com? | Who ranks |
+|---|---|---|
+| gen z keynote speaker australia | No | Claire Madden (many bureau pages), Milly Bannister, Scott Millar, Ben Hamer (Saxton), Kirryn Zerna, A-Speakers Gen Z topic page |
+| staff retention keynote speaker | No | Cara Silletto (WSB, BigSpeak, A-Speakers), Allison Massari, Dave Delaney, SHRM session pages |
+| workplace culture keynote speaker australia | No | Karen Maher, Michelle Holland, Marie-Claire Ross, Saxton and Australian Speakers Bureau culture lists |
+| youth leadership keynote speaker | No | US and Canadian bureaus (Speakers Canada, Executive Speakers, AAE, Premier) |
+| gen z in the workplace speaker | No | SHRM Talent 2026 speakers, Let's Engage top 20, Futurist Speakers |
+| who is Wil Massara | No | Frederic Massara and unrelated Wils. "Wil Massara keynote speaker" returns Saxton, ICMI and Australian Speaker profiles, not wilmassara.com |
+
+Read: unchanged from November. Bureau profiles still own the name query; the domain is not yet cited for any commercial query.
+
+### Enquiries
+- Unknown. Asked Wil for this month's count and the page field on each.
+
+### Recommendations
+1. Strengthen /about/: change the H1 from "A kid from a coal town." to one that names him and the role (for example "Wil Massara: Gen Z keynote speaker and YLAA founder"), keeping the coal-town line as the kicker, and open with a two-sentence "Who is Wil Massara?" answer. Carried over from November; the name query is still owned by bureaus.
+2. Strengthen /speaking/workplace-culture-speaker/: add an answer-first FAQ "Who is a workplace culture keynote speaker in Australia for staff events?" with the 65,000+ / 1,500+ proof, and link to it from the two Gen Z management posts (no blog post links to it today; only one links to the retention page).
+3. Blog: "What a good school AI policy looks like in 2027" (schools must embrace AI), a companion to the AI-ban post, which drives most impressions and AI Overview appearances.
+4. Blog: "Your youngest staff are already leading. Here is how to let them" (young people lead now / Gen Z at work).
+5. Proof: one named client testimonial from a corporate or HR event on the corporate pages, only from a real organiser Wil confirms. [CONFIRM which]
+6. Technical: no failures. Decide on and commit (or discard) the uncommitted working-tree edits so the next deploy is clean.
