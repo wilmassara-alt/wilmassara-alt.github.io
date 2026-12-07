@@ -27,8 +27,8 @@ const person = {
   knowsAbout: ['Youth leadership', 'Gen Z', 'Future of work', 'Education', 'Student leadership', 'Co-design', 'Youth engagement', 'Social enterprise', 'Intergenerational leadership', 'AI in education'],
   hasOccupation: [
     { '@type': 'Occupation', name: 'Keynote speaker', occupationLocation: { '@type': 'Country', name: 'Australia' } },
-    { '@type': 'Occupation', name: 'Chief Executive Officer, Youth Leadership Academy Australia' },
-    { '@type': 'Occupation', name: 'General Manager, Youth Leadership and Business Summit' },
+    { '@type': 'Occupation', name: 'Founder and Chief Executive Officer, Youth Leadership Academy Australia' },
+    { '@type': 'Occupation', name: 'General Manager, YLBS Australia (Youth Leadership and Business Summit Australia)' },
     { '@type': 'Occupation', name: 'Head of Growth, The Youth Impact Foundation' },
   ],
   worksFor: [
@@ -92,5 +92,19 @@ const graph = { '@context': 'https://schema.org', '@graph': [person, website, we
       if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
     </script>
     <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "0a81d8f2a4df4cc48406861efd8c0d61"}'></script>
+    {SITE.gaId && (
+      <script is:inline define:vars={{ gaId: SITE.gaId }}>
+        // Google Analytics 4, loaded only after the page is ready so it never slows first paint.
+        // The thank-you page records an enquiry as a "generate_lead" event.
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', gaId);
+        if (location.pathname === '/thank-you/') window.gtag('event', 'generate_lead', { form: 'booking' });
+        var loadGa = function () { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId; document.head.appendChild(s); };
+        var idleGa = function () { 'requestIdleCallback' in window ? window.requestIdleCallback(loadGa, { timeout: 3000 }) : setTimeout(loadGa, 1500); };
+        if (document.readyState === 'complete') idleGa(); else window.addEventListener('load', idleGa, { once: true });
+      </script>
+    )}
   </body>
 </html>

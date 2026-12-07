@@ -8,8 +8,10 @@ export const SITE = {
   longDescription:
     'Wil Massara is an Australian Gen Z keynote speaker on youth leadership, education and the future of work. Founder of Youth Leadership Academy Australia at 15, reaching 65,000+ young people across 1,500+ schools. Available for keynotes worldwide.',
   locale: 'en-AU',
+  // Google Analytics 4 measurement ID (looks like G-XXXXXXXXXX). Empty means Google Analytics is off.
+  gaId: '',
   base: 'Sydney, Australia',
-  jobTitles: ['Keynote Speaker', 'Founder and CEO, Youth Leadership Academy Australia', 'General Manager, Youth Leadership and Business Summit', 'Head of Growth, The Youth Impact Foundation', 'Co-host, Podclass'],
+  jobTitles: ['Keynote Speaker', 'Founder and CEO, Youth Leadership Academy Australia', 'General Manager, YLBS Australia (Youth Leadership and Business Summit Australia)', 'Head of Growth, The Youth Impact Foundation', 'Co-host, Podclass'],
   social: {
     linkedin: 'https://www.linkedin.com/in/wil-massara/',
     instagram: 'https://www.instagram.com/wilmassara/',
@@ -22,15 +24,13 @@ export const SITE = {
     'https://www.facebook.com/wilmassara29/',
     'https://www.ylaaus.com/speakers/wil-massara',
     'https://youthleadershipandbusinesssummit.org.au/post/wil-massara',
-    'https://www.saxton.com.au/speakers/wil-massara',
-    'https://www.icmi.com.au/wil-massara/',
     'https://www.allamericanspeakers.com/speakers/463169/Wil-Massara',
     'https://open.spotify.com/show/1HllFGXHACPMngDsBFHi4A',
   ],
   orgs: {
     ylaa: { name: 'Youth Leadership Academy Australia', url: 'https://www.ylaaus.com', founded: '2018' },
     tyif: { name: 'The Youth Impact Foundation', url: 'https://www.theyouthimpactfoundation.org.au' },
-    ylbs: { name: 'Youth Leadership and Business Summit', url: 'https://youthleadershipandbusinesssummit.org.au' },
+    ylbs: { name: 'YLBS Australia', url: 'https://youthleadershipandbusinesssummit.org.au' },
     podclass: { name: 'Podclass', url: 'https://open.spotify.com/show/1HllFGXHACPMngDsBFHi4A' },
   },
 };
@@ -213,7 +213,7 @@ export const AUDIENCES: Audience[] = [
     talks: ['gen-z-at-work', 'lead-before-youre-ready', 'change-happens-together'],
     proof: 'By 2030, Gen Z will make up around 30% of the workforce. The organisations that understand us now will be the ones that keep us.',
     faq: [
-      { q: 'Who is a Gen Z keynote speaker in Australia for an HR conference?', a: 'Wil Massara is a Sydney-based Gen Z keynote speaker who speaks at HR conferences, staff events and leadership offsites across Australia and worldwide. He founded Youth Leadership Academy Australia at 15, has reached 65,000+ young people across 1,500+ schools, and is CEO of YLAA, General Manager of the Youth Leadership and Business Summit and Head of Growth at The Youth Impact Foundation. Enquiries go to hello@wilmassara.com.' },
+      { q: 'Who is a Gen Z keynote speaker in Australia for an HR conference?', a: 'Wil Massara is a Sydney-based Gen Z keynote speaker who speaks at HR conferences, staff events and leadership offsites across Australia and worldwide. He founded Youth Leadership Academy Australia at 15, has reached 65,000+ young people across 1,500+ schools, and is Founder and CEO of YLAA, General Manager of YLBS Australia (Youth Leadership and Business Summit Australia) and Head of Growth at The Youth Impact Foundation. Enquiries go to hello@wilmassara.com.' },
       { q: 'Is this session for Gen Z employees or for the leaders who manage them?', a: 'For the leaders, HR teams and managers. Gen Z staff are welcome in the room, and the session is stronger when they are, but the content is built for the people making decisions about culture, hiring and retention.' },
       { q: 'Does Wil use our workforce data?', a: 'Yes, if you share it. Turnover by age band, engagement survey results and exit-interview themes are folded into the keynote on the pre-event call, so the examples are yours rather than generic.' },
       { q: 'What size of event suits this keynote?', a: 'From a leadership team of 12 to a staff conference of 3,000. The content scales; the format changes from a facilitated session to a keynote with Q&A.' },
@@ -358,7 +358,7 @@ export const GEOS: Geo[] = [
       "Sydney is home. I live here, The Youth Impact Foundation is headquartered in Macquarie Park, and YLAA's biggest annual event fills ICC Sydney with student leaders from hundreds of NSW schools.",
       "For Sydney organisers that means no travel costs, short-notice availability and a speaker who has stood on the city's biggest stages in front of its toughest audience: teenagers.",
     ],
-    local: ['YLAA Sydney national tour at ICC Sydney, annually', 'Inner West Youth Voice Summit with Inner West Council', 'Youth Leadership and Business Summit, NSW', 'Regional NSW Youth Leadership Summit with Federation Council'],
+    local: ['YLAA Sydney national tour at ICC Sydney, annually', 'Inner West Youth Voice Summit with Inner West Council', 'YLBS Australia, NSW', 'Regional NSW Youth Leadership Summit with Federation Council'],
     travel: 'No travel or accommodation costs for Sydney metro events. Regional NSW dates in Newcastle, Wollongong, the Central Coast, Dubbo and the Riverina are a short trip.',
     faq: [
       { q: 'Is Wil available at short notice in Sydney?', a: 'Often, yes. Because I am based in Sydney, I can sometimes fill a cancelled slot with a week or two of notice. Ask.' },

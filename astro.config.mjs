@@ -13,6 +13,8 @@ export default defineConfig({
     '/contact': '/book/',
     '/faqs': '/speaking/',
     '/blog/7-reasons-why-hiring-young-people-changed-the-way-i-lead-and-why-it-could-transform-your-business-too': '/blog/hiring-young-people-changed-the-way-i-lead/',
+    '/blog/what-gen-z-values-in-the-workplace-in-2025-backed-by-research': '/blog/what-gen-z-values-in-the-workplace/',
+    '/home': '/',
   },
   build: { format: 'directory' },
   integrations: [
