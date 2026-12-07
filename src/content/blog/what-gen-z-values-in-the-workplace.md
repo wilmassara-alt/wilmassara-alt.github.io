@@ -47,6 +47,8 @@ Outdated tech is a hard pass. We expect the tools we use at work to be as good a
 
 We don't want to be a checkbox in your diversity stats. We want to contribute, and we want to be heard. A 2022 study by Ranasinghe and Athukorala found Gen Z expects their ideas to be considered and respected even early in their careers. This is the one most leaders get wrong. Asking for input and then ignoring it is worse than not asking.
 
+If your team needs to hear this from someone who is Gen Z, that is what I do as a [Gen Z workplace speaker](/speaking/gen-z-workplace-speaker/).
+
 ## Final thought
 
 Gen Z isn't entitled. We're just not willing to play by broken rules. The future of work is collaborative, flexible, purpose-driven and inclusive. If you want to keep Gen Z talent, stop trying to fix them and start fixing the environment.

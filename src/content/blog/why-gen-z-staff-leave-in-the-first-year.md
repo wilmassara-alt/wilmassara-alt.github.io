@@ -60,6 +60,8 @@ Gen Z was raised on the why. The rule itself is rarely the problem. The missing 
 
 ## What keeps them
 
+I take leadership and HR teams through these moments as a [Gen Z workplace speaker](/speaking/gen-z-workplace-speaker/).
+
 Put the five moments together and the answer is not complicated. Tell the truth in the interview. Give real work in week one. Ask before you tell. Show the next step before the first review. Explain the why. None of it costs money, and all of it has to be done by the direct manager, which is why retention programs run from head office so often fail.
 
 The organisations that keep Gen Z staff past the first year are not the ones with the best perks. They are the ones where a 22-year-old can look around in month three and see that they are needed, heard and going somewhere. Randstad's finding that only 6% plan to stay indefinitely is not a verdict on young people. It is a verdict on how many workplaces give them a reason to.
