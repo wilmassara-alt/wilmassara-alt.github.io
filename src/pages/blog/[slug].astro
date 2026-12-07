@@ -15,7 +15,8 @@ import stage from '@/assets/photos/hero-stage.jpg';
 const bandFor: Record<string, any> = { 'Gen Z at work': podcast, 'Leadership': stage, 'Education': auditorium, 'Youth leadership': auditorium, 'Co-design': panel, 'AI in education': laugh };
 
 export async function getStaticPaths() {
-  const posts = await getCollection('blog', ({ data }) => !data.draft);
+  // Drafts can be previewed on the local dev server; they are never built.
+  const posts = await getCollection('blog', ({ data }) => import.meta.env.DEV || !data.draft);
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
@@ -41,7 +42,8 @@ const h2s = headings.filter((h) => h.depth === 2);
         <p class="t-small"><span class="font-extrabold">Wil Massara</span>, <a href="/blog/" class="link">Blog</a>, {post.data.category}, published {fmt(post.data.pubDate)}{post.data.updatedDate && post.data.updatedDate > post.data.pubDate ? `, updated ${fmt(post.data.updatedDate)}` : ''}, {post.data.readingTime} min read</p>
       </div>
     </header>
-    <div class="pic mt-10 aspect-[16/6] max-h-[60svh] w-full"><Image src={bandFor[post.data.category] ?? stage} alt={`Wil Massara, ${post.data.category.toLowerCase()} keynote`} width={2000} class="h-full w-full object-cover" loading="eager" /></div>
+    {/* Talk posts show their own event photos, so no stock banner. */}
+    {post.data.category !== 'From the stage' && <div class="pic mt-10 aspect-[16/6] max-h-[60svh] w-full"><Image src={bandFor[post.data.category] ?? stage} alt={`Wil Massara, ${post.data.category.toLowerCase()} keynote`} width={2000} class="h-full w-full object-cover" loading="eager" /></div>}
     <div class="frame section-tight grid gap-12 md:grid-cols-12">
       <aside class="md:col-span-3">{h2s.length > 2 && <nav class="md:sticky md:top-24 t-small" aria-label="On this page"><p class="font-extrabold">On this page</p><ul class="mt-3 space-y-2">{h2s.map((h) => <li><a href={`#${h.slug}`} class="link">{h.text}</a></li>)}</ul></nav>}</aside>
       <div class="prose-wm md:col-span-8 md:col-start-5"><Content /></div>
