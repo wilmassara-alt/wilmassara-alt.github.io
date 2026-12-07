@@ -1,5 +1,5 @@
 ---
-title: "Westpac TYN Summit 2026: what stops 600 young professionals from taking action"
+title: "Westpac TYN Summit: what stops 600 young professionals from taking action"
 description: "My keynote for Westpac's Youth Network at ICC Sydney, and why perfectionism, more than fear of failing, kept coming up in the room."
 pubDate: 2026-12-08
 category: "From the stage"
@@ -15,11 +15,11 @@ faq:
 
 I had the privilege of speaking with 600 young professionals at the Westpac Youth Network (TYN) Summit, in the room at ICC Sydney and in viewing hubs. The thing that came up again and again wasn't fear of failing. It was PERFECTIONISM.
 
-![Wil Massara speaking on stage in front of large TYN letters at the Westpac TYN Summit 2026](./images/wil-massara-westpac-tyn-summit-2026.jpg)
+![Wil Massara speaking on stage in front of large TYN letters at the Westpac TYN Summit](./images/wil-massara-westpac-tyn-summit-2026.jpg)
 
 ## What happened in the room
 
-![A conference room at ICC Sydney with young professionals seated at round tables, facing a stage and two screens reading TYN Summit 2026, Accelerate, In the driver's seat](./images/westpac-tyn-summit-2026-room.jpg)
+![A conference room at ICC Sydney with young professionals seated at round tables, facing a stage and two screens reading TYN Summit, Accelerate, In the driver's seat](./images/westpac-tyn-summit-2026-room.jpg)
 
 The theme was Accelerate, in the driver's seat.
 
