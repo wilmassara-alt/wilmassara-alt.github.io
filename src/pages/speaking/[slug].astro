@@ -3,6 +3,7 @@ import Base from '@/layouts/Base.astro';
 import { Image } from 'astro:assets';
 import { SITE, TALKS, AUDIENCES, TESTIMONIALS, type Talk, type Audience } from '@/data/site';
 import FAQ from '@/components/FAQ.astro';
+import TrustedBy from '@/components/TrustedBy.astro';
 import BookingForm from '@/components/BookingForm.astro';
 import PhotoStrip from '@/components/PhotoStrip.astro';
 import heart from '@/assets/photos/stage-heart.jpg';
@@ -41,6 +42,8 @@ const h1 = talk ? talk.title : audience!.name;
     </div>
     <div class="pic pic-drift aspect-[4/5] rise md:col-span-4 md:col-start-9"><Image src={img} alt={talk ? `Wil Massara presenting ${talk.title}` : audience!.h1} width={900} class="h-full w-full object-cover" loading="eager" /></div>
   </section>
+
+  {['corporate', 'gen-z-workplace-speaker', 'staff-retention-speaker', 'workplace-culture-speaker'].includes(slug) && <div class="mt-16"><TrustedBy /></div>}
 
   {talk && (
     <section class="frame section grid gap-12 md:grid-cols-12" aria-labelledby="talk-h">

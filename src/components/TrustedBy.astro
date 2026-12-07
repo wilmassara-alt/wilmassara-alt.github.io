@@ -1,0 +1,42 @@
+---
+import { Image } from 'astro:assets';
+import westpac from '@/assets/logos/westpac.png';
+import curtin from '@/assets/logos/curtin-university.png';
+import contour from '@/assets/logos/contour-education.png';
+import liwa from '@/assets/logos/liwa-aquatics.png';
+import positive from '@/assets/logos/positive-schools.png';
+// h is the display height in px, set per logo so they carry similar visual weight.
+const logos = [
+  { src: westpac, name: 'Westpac', h: 36, href: '/blog/westpac-tyn-summit-2026/' },
+  { src: curtin, name: 'Curtin University', h: 40 },
+  { src: contour, name: 'Contour Education', h: 26 },
+  { src: liwa, name: 'LIWA Aquatics', h: 72, href: '/blog/liwa-aquatics-conference/' },
+  { src: positive, name: 'Positive Schools', h: 56 },
+];
+---
+<section class="trusted frame" aria-labelledby="trusted-h">
+  <h2 id="trusted-h" class="t-lead font-extrabold">Trusted by</h2>
+  <ul>
+    {logos.map((l) => {
+      const img = <Image src={l.src} alt={l.name} height={l.h * 2} width={Math.round((l.src.width / l.src.height) * l.h * 2)} style={`height:${l.h}px`} />;
+      return <li>{l.href ? <a href={l.href} aria-label={`${l.name}: read about the talk`}>{img}</a> : img}</li>;
+    })}
+  </ul>
+  <p class="t-small">Wil Massara, Gen Z keynote speaker, has worked with Westpac, Curtin University, Contour Education, LIWA Aquatics and Positive Schools.</p>
+</section>
+
+<style>
+  /* White field so every logo keeps its own colours. */
+  .trusted { background: #fff; color: var(--color-ink); padding-block: 40px; }
+  ul { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 32px 40px; }
+  li { display: flex; justify-content: center; }
+  a { display: flex; align-items: center; min-height: 44px; transition: transform var(--t-hover) ease; }
+  a:hover { transform: translateY(-3px); }
+  p { margin-top: 32px; }
+  img { width: auto; max-width: 100%; object-fit: contain; }
+  @media (min-width: 1024px) {
+    .trusted { padding-block: 56px; }
+    ul { justify-content: space-between; flex-wrap: nowrap; margin-top: 32px; }
+  }
+  @media (prefers-reduced-motion: reduce) { a { transition: none; } a:hover { transform: none; } }
+</style>

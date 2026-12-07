@@ -6,6 +6,7 @@ import FAQ from '@/components/FAQ.astro';
 import CTA from '@/components/CTA.astro';
 import Reel from '@/components/Reel.astro';
 import Quotes from '@/components/Quotes.astro';
+import TrustedBy from '@/components/TrustedBy.astro';
 import { getCollection } from 'astro:content';
 import laugh from '@/assets/photos/candid-1.jpg';
 import auditorium from '@/assets/photos/auditorium.jpg';
@@ -75,6 +76,8 @@ const beliefs = [
       </div>
     </div>
   </section>
+
+  <TrustedBy />
 
   <!-- 2. Intro: the statement, two photographs -->
   <section class="frame section grid gap-12 lg:grid-cols-12 lg:items-start" aria-labelledby="intro-h">
