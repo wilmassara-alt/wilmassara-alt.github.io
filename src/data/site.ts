@@ -203,11 +203,11 @@ export const AUDIENCES: Audience[] = [
   },
   {
     slug: 'gen-z-workplace-speaker', name: 'Gen Z in the workplace',
-    h1: 'Gen Z in the workplace speaker in Australia for staff conferences and leadership teams',
-    title: 'Gen Z in the Workplace Speaker Australia | HR Conferences & Staff Events | Wil Massara',
+    h1: 'Gen Z in the workplace keynote speaker in Australia for staff conferences and leadership teams',
+    title: 'Gen Z in the Workplace Keynote Speaker Australia | Book Wil Massara',
     description: 'Book Wil Massara, a Gen Z keynote speaker on Gen Z in the workplace, for staff conferences, HR events and leadership offsites. What young employees want, why they leave, what to change.',
     intro: [
-      "Most sessions about Gen Z in the workplace are delivered to Gen Z. This one is for the people who lead them. I have run an organisation since I was 15, and I have hired and led young staff, not all of whom stayed. I know what your newest employees want because I am one of them.",
+      "Looking to book a Gen Z in the workplace keynote speaker? Most sessions about Gen Z in the workplace are delivered to Gen Z. This one is for the people who lead them. I have run an organisation since I was 15, and I have hired and led young staff, not all of whom stayed. I know what your newest employees want because I am one of them.",
       "Staff conferences, HR summits and leadership teams book this session when the turnover numbers for under-30s have become a board conversation, when a graduate program is leaking, or when a culture survey says the youngest cohort feels unseen.",
     ],
     outcomes: ['A clear, research-backed picture of what Gen Z values at work: purpose, flexibility, growth, feedback, a voice', 'The real reasons young staff leave in the first 12 to 18 months, and the five changes that move the number', 'A candid session for managers that replaces "they are lazy" with something they can act on', 'Formats from a 45-minute keynote to a half-day working session with the people team'],
@@ -222,11 +222,11 @@ export const AUDIENCES: Audience[] = [
   },
   {
     slug: 'staff-retention-speaker', name: 'Staff retention and engagement',
-    h1: 'Staff retention keynote speaker: keeping Gen Z and early-career talent',
-    title: 'Staff Retention Keynote Speaker | Gen Z & Early-Career Talent | Wil Massara',
+    h1: 'Gen Z employee retention speaker: keeping early-career talent',
+    title: 'Gen Z Employee Retention Speaker | Staff Retention Keynote | Wil Massara',
     description: 'Wil Massara speaks on staff retention and employee engagement for organisations losing Gen Z and early-career talent. Practical, research-backed, from a leader who is Gen Z.',
     intro: [
-      "Replacing a 25-year-old costs an organisation months of productivity and a recruitment fee, and most leave for reasons that were visible at month three. I speak to leadership teams and HR conferences about why early-career staff walk, and what the organisations that keep them do differently.",
+      "Replacing a 25-year-old costs an organisation months of productivity and a recruitment fee, and most leave for reasons that were visible at month three. As a Gen Z employee retention speaker, I talk to leadership teams and HR conferences about why early-career staff walk, and what the organisations that keep them do differently.",
       "This is not a motivation session. It is a straight account of what Gen Z expects from a job, where the generational gap is real and where it is a myth, and the practical changes to onboarding, feedback, flexibility and progression that move retention numbers.",
     ],
     outcomes: ['Why early-career staff leave, in their words rather than the exit interview', 'The five changes to onboarding, feedback, flexibility, progression and purpose that keep them', 'A manager-level playbook that works on Monday', 'Optional follow-up workshop with the people and culture team to build the plan'],
@@ -243,7 +243,7 @@ export const AUDIENCES: Audience[] = [
     title: 'Workplace Culture Keynote Speaker | Staff Events & All-Hands | Wil Massara',
     description: 'Book Wil Massara for staff events, all-hands, culture days and leadership offsites. A Gen Z keynote speaker on building a culture that young talent stays in, with energy and an argument.',
     intro: [
-      "Staff events need a speaker who can hold a room of 50 or 5,000, say something the room has not heard, and leave people with something to do. I open staff conferences, culture days and leadership offsites with the story of building a national organisation at 15, then make it about them.",
+      "Staff events need a workplace keynote speaker who can hold a room of 50 or 5,000, say something the room has not heard, and leave people with something to do. I open staff conferences, culture days and leadership offsites with the story of building a national organisation at 15, then make it about them.",
       "Organisations book this session for an all-hands that needs energy, a culture day that needs a point of view on the next generation, or an offsite where the leadership team is working out how to lead a workforce that is getting younger.",
     ],
     outcomes: ['An opening keynote with energy and an argument, not a highlight reel', 'A culture lens on the next generation: what Gen Z values, what drives them out', 'A reframe of failure and backing people early that lands with a 50-year-old executive and a 22-year-old graduate at the same time', 'Panels, fireside conversations and MC roles for multi-day staff events'],
