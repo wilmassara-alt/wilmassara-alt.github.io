@@ -44,7 +44,7 @@ gh api -X PUT repos/wilmassara-alt/wilmassara-alt.github.io/pages -F https_enfor
 
 ## Content rules
 
-- Canonical numbers: 65,000+ young people, 1,500+ schools. Founded YLAA at 15 in 2018.
+- Canonical numbers: 70,000+ young people, 1,500+ schools. Founded YLAA at 15 in 2018.
 - No current age anywhere. No em dashes. Australian spelling.
 - Fees on request only; no bureau names on the site.
 - Never invent clients, quotes, press or statistics.

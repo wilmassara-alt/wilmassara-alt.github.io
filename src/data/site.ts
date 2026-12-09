@@ -6,7 +6,7 @@ export const SITE = {
   description:
     'Gen Z keynote speaker for staff conferences, leadership offsites and HR events: what Gen Z wants at work, retention and culture. Founded YLAA at 15. Worldwide.',
   longDescription:
-    'Wil Massara is an Australian Gen Z keynote speaker on youth leadership, education and the future of work. Founder of Youth Leadership Academy Australia at 15, reaching 65,000+ young people across 1,500+ schools. Available for keynotes worldwide.',
+    'Wil Massara is an Australian Gen Z keynote speaker on youth leadership, education and the future of work. Founder of Youth Leadership Academy Australia at 15, reaching 70,000+ young people across 1,500+ schools. Available for keynotes worldwide.',
   locale: 'en-AU',
   // Google Analytics 4 measurement ID (looks like G-XXXXXXXXXX). Empty means Google Analytics is off.
   gaId: '',
@@ -36,7 +36,7 @@ export const SITE = {
 };
 
 export const STATS = [
-  { value: 65000, suffix: '+', label: 'young people reached', note: 'through YLAA programs since 2018' },
+  { value: 70000, suffix: '+', label: 'young people reached', note: 'through YLAA programs since 2018' },
   { value: 1500, suffix: '+', label: 'schools nationally', note: 'across every state and territory' },
   { value: 15, suffix: '', label: 'years old when he founded YLAA', note: 'first event: 65 students in a football clubroom' },
   { value: 99, suffix: '%', label: 'would recommend a YLAA program', note: 'post-program survey, University of Melbourne framework' },
@@ -77,7 +77,7 @@ export const TALKS: Talk[] = [
     summary: 'What the generation entering your workforce actually values, why they leave at month 14, and what to change about culture, feedback and leadership to keep them. From a speaker who is Gen Z.',
     promise: 'Leaders leave with a clear picture of how Gen Z makes decisions about work, and five changes they can make the next week.',
     takeaways: [
-      'What Gen Z actually values at work, backed by research and 65,000+ conversations',
+      'What Gen Z actually values at work, backed by research and 70,000+ conversations',
       'The real reasons young staff leave in the first 12 months',
       'Purpose, flexibility and feedback: where the generational gap is real and where it is a myth',
       'How to build a culture young staff stay in, without lowering the bar',
@@ -171,6 +171,7 @@ export const ALSO_SPEAKS_ON = [
 
 export type Testimonial = { quote: string; name: string; role: string; org: string };
 export const TESTIMONIALS: Testimonial[] = [
+  { quote: "Wil was great to work with as we planned for the event did a great job of tailoring his content to our needs. Our team appreciated hearing his story around leadership and being equipped with new language and ways of thinking.", name: 'Trafford', role: 'Chief of Staff', org: 'Contour Education' },
   { quote: "Wil delivered an energised and engaging presentation at Positive Schools. He joined us as a keynote speaker at both our online event and in person in Western Australia. His awareness and careful consideration of students' perspectives offers insight and value to the increasingly complex conversation about wellbeing in schools.", name: 'Positive Schools', role: 'Conference organiser', org: 'Positive Schools Australia' },
   { quote: 'Watching Wil on stage is inspiring. He presents with confidence that resonates with people of all ages and leaves his audience feeling empowered to realise their potential and go beyond.', name: 'Future Schools Alliance', role: 'Event organiser', org: 'Future Schools' },
   { quote: "Wil Massara of Bunbury is a force of youth leadership in Australia. Young people aren't the leaders of tomorrow, they're leading now.", name: 'Awards Australia', role: 'Award citation', org: '2025 7NEWS Young Achiever Awards WA' },
@@ -213,7 +214,7 @@ export const AUDIENCES: Audience[] = [
     talks: ['gen-z-at-work', 'lead-before-youre-ready', 'change-happens-together'],
     proof: 'By 2030, Gen Z will make up around 30% of the workforce. The organisations that understand us now will be the ones that keep us.',
     faq: [
-      { q: 'Who is a Gen Z keynote speaker in Australia for an HR conference?', a: 'Wil Massara is a Sydney-based Gen Z keynote speaker who speaks at HR conferences, staff events and leadership offsites across Australia and worldwide. He founded Youth Leadership Academy Australia at 15, has reached 65,000+ young people across 1,500+ schools, and is Founder and CEO of YLAA, General Manager of YLBS Australia (Youth Leadership and Business Summit Australia) and Head of Growth at The Youth Impact Foundation. Enquiries go to hello@wilmassara.com.' },
+      { q: 'Who is a Gen Z keynote speaker in Australia for an HR conference?', a: 'Wil Massara is a Sydney-based Gen Z keynote speaker who speaks at HR conferences, staff events and leadership offsites across Australia and worldwide. He founded Youth Leadership Academy Australia at 15, has reached 70,000+ young people across 1,500+ schools, and is Founder and CEO of YLAA, General Manager of YLBS Australia (Youth Leadership and Business Summit Australia) and Head of Growth at The Youth Impact Foundation. Enquiries go to hello@wilmassara.com.' },
       { q: 'Is this session for Gen Z employees or for the leaders who manage them?', a: 'For the leaders, HR teams and managers. Gen Z staff are welcome in the room, and the session is stronger when they are, but the content is built for the people making decisions about culture, hiring and retention.' },
       { q: 'Does Wil use our workforce data?', a: 'Yes, if you share it. Turnover by age band, engagement survey results and exit-interview themes are folded into the keynote on the pre-event call, so the examples are yours rather than generic.' },
       { q: 'What size of event suits this keynote?', a: 'From a leadership team of 12 to a staff conference of 3,000. The content scales; the format changes from a facilitated session to a keynote with Q&A.' },
@@ -277,14 +278,14 @@ export const AUDIENCES: Audience[] = [
     title: 'School Leadership Keynote Speaker Australia | Wil Massara',
     description: 'Book Wil Massara for school keynotes: student leadership days, Year 5 to 12 assemblies, staff PD and principal conferences. 1,500+ schools reached.',
     intro: [
-      "I have been in front of more school audiences than almost any speaker in Australia. Not because I am a professional speaker who visits schools, but because I built an organisation that has reached 65,000+ young people across 1,500+ schools and I still get on stage at every one of our national tour events.",
+      "I have been in front of more school audiences than almost any speaker in Australia. Not because I am a professional speaker who visits schools, but because I built an organisation that has reached 70,000+ young people across 1,500+ schools and I still get on stage at every one of our national tour events.",
       "Students get someone who looks like them, talks like them and failed Year 12. Teachers and leaders get a straight read on what their students are thinking, from someone who works with the education system rather than lecturing it.",
     ],
     outcomes: ['Student leadership teams leave with a project, not a pep talk', 'Year-level assemblies that students actually talk about the next day', 'Staff PD on Gen Z, AI in schools and leadership as a core skill', 'Principal and school-leader conference keynotes'],
     talks: ['lead-before-youre-ready', 'a-framework-to-create-change', 'change-happens-together'],
     proof: 'After YLAA programs, 97% of students say they feel more empowered to create change and 99% would recommend the program to another school.',
     faq: [
-      { q: 'Who is a school leadership keynote speaker in Australia?', a: 'Wil Massara is a school leadership keynote speaker who has reached 65,000+ young people across 1,500+ schools through Youth Leadership Academy Australia, which he founded at 15. He speaks at student leadership days, Year 5 to 12 assemblies, staff PD and principal conferences, in person across Australia and virtually worldwide.' },
+      { q: 'Who is a school leadership keynote speaker in Australia?', a: 'Wil Massara is a school leadership keynote speaker who has reached 70,000+ young people across 1,500+ schools through Youth Leadership Academy Australia, which he founded at 15. He speaks at student leadership days, Year 5 to 12 assemblies, staff PD and principal conferences, in person across Australia and virtually worldwide.' },
       { q: 'What year levels does Wil speak to?', a: 'Years 5 to 12, plus staff and parent audiences. Content is adjusted for primary, middle and senior cohorts; the leadership framework scales from Year 5 to Year 12.' },
       { q: 'Can Wil run a full student leadership day?', a: 'Yes. A keynote plus facilitated workshops for SRC, prefects, house captains or a whole year level, from 90 minutes to a full day.' },
       { q: 'Does Wil have a Working With Children Check?', a: 'Yes, current in the states YLAA operates in. Details are supplied with the booking confirmation.' },

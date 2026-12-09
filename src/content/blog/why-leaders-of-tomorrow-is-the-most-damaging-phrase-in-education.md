@@ -11,7 +11,7 @@ faq:
   - q: "What should schools say instead of 'leaders of tomorrow'?"
     a: "Say what is true: young people lead now. Then back it up with responsibility that has consequences, real budgets, real audiences and real decisions, not a badge and a speech at assembly."
   - q: "Can young people really lead before they finish school?"
-    a: "Yes. Youth Leadership Academy Australia was founded by a Year 11 student and has since reached 65,000+ young people across 1,500+ schools. Student-led campaigns, councils and summits happen every week in Australian schools."
+    a: "Yes. Youth Leadership Academy Australia was founded by a Year 11 student and has since reached 70,000+ young people across 1,500+ schools. Student-led campaigns, councils and summits happen every week in Australian schools."
 ---
 
 "Leaders of tomorrow" is the most damaging phrase in education because it tells young people to wait. It sounds like praise. It works like a delay.
@@ -34,7 +34,7 @@ The phrase is comfortable for everyone except the young person.
 
 Because the evidence says young people lead when they are given the chance, not when they reach a certain age.
 
-I founded Youth Leadership Academy Australia in Year 11. The first event was 65 students in a football clubroom in Perth. Nobody waited for a qualification. Since then, YLAA has reached 65,000+ young people across 1,500+ schools, and after our programs 97% of students say they feel more empowered to create change.
+I founded Youth Leadership Academy Australia in Year 11. The first event was 65 students in a football clubroom in Perth. Nobody waited for a qualification. Since then, YLAA has reached 70,000+ young people across 1,500+ schools, and after our programs 97% of students say they feel more empowered to create change.
 
 That number is not a mindset shift. It is what happens when someone finally treats you as a leader of today.
 

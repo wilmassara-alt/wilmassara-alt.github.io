@@ -66,7 +66,7 @@ const h1 = talk ? talk.title : audience!.name;
       <section class="frame section grid gap-12 md:grid-cols-12" aria-labelledby="aud-h">
         <h2 id="aud-h" class="t-head rise md:sticky md:top-24 md:col-span-4 md:self-start">What you get</h2>
         <div class="prose-wm md:col-span-7 md:col-start-6">
-          <p class="rise"><strong>Wil Massara is a Gen Z keynote speaker for {audience.name.toLowerCase()} audiences.</strong> He founded Youth Leadership Academy Australia at 15; it has reached 65,000+ young people across 1,500+ schools. Keynotes run 30 to 60 minutes, in person worldwide or virtually from Sydney.</p>
+          <p class="rise"><strong>Wil Massara is a Gen Z keynote speaker for {audience.name.toLowerCase()} audiences.</strong> He founded Youth Leadership Academy Australia at 15; it has reached 70,000+ young people across 1,500+ schools. Keynotes run 30 to 60 minutes, in person worldwide or virtually from Sydney.</p>
           {audience.intro.slice(1).map((p) => <p class="rise">{p}</p>)}
           <ul>{audience.outcomes.map((o) => <li class="rise">{o}</li>)}</ul>
           <blockquote class="rise">{audience.proof}</blockquote>
